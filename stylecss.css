@@ -1,0 +1,196 @@
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', Arial, sans-serif;
+}
+
+/* Body */
+body{
+  color:#5a3d4d;
+  text-align:center;
+  background:linear-gradient(135deg,#fff0f6,#ffe4ec);
+}
+
+/* Background image */
+.bg-image{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100vh;
+  background:url("images/3.jpeg") center/cover no-repeat fixed;
+  z-index:-2;
+  opacity:0.4;
+}
+
+/* Overlay */
+.overlay{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(255,240,245,0.7);
+  z-index:-1;
+}
+
+/* Container principal */
+.container{
+  max-width:900px;
+  margin:40px auto;
+  padding:40px;
+  background:white;
+  border-radius:30px;
+  box-shadow:0 10px 35px rgba(255,182,193,0.4);
+}
+
+/* Intro card */
+.intro-card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:linear-gradient(135deg,#ffd6e7,#ffe6f0);
+  padding:30px;
+  border-radius:25px;
+  margin-bottom:35px;
+  flex-wrap:wrap;
+}
+
+/* Texte intro */
+.intro-text{
+  flex:1;
+  text-align:left;
+}
+
+/* Photo ronde */
+.profile-square{
+  width:160px;
+  height:160px;
+  object-fit:cover;
+  border-radius:50%;
+  border:5px solid #ffb6d5;
+  box-shadow:0 0 20px rgba(255,105,180,0.5);
+  animation:float 3s ease-in-out infinite;
+}
+
+/* Animation photo */
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+  100%{transform:translateY(0);}
+}
+
+/* Titre */
+h1{
+  color:#c21875;
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+/* Tagline */
+.tagline{
+  font-style:italic;
+  font-size:1.1rem;
+  margin:10px 0 20px;
+  color:#d63384;
+}
+
+/* Bouton rose */
+.btn-rose{
+  background:linear-gradient(135deg,#ff6fb5,#ff3f9c);
+  color:white;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+  box-shadow:0 5px 15px rgba(255,105,180,0.4);
+}
+
+.btn-rose:hover{
+  transform:translateY(-2px);
+  background:linear-gradient(135deg,#ff3f9c,#ff1f84);
+}
+
+/* Grid -> cartes verticales */
+.card-grid{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:25px;
+}
+
+/* Cartes */
+.card-white{
+  background:white;
+  border-radius:20px;
+  padding:30px;
+  width:70%;
+  box-shadow:0 8px 20px rgba(255,182,193,0.3);
+  transition:0.3s;
+}
+
+/* Hover cartes */
+.card-white:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(255,105,180,0.4);
+}
+
+/* Titres des cartes */
+.card-white h2{
+  color:#d63384;
+  margin-bottom:10px;
+}
+
+/* Style oval */
+.oval-card{
+  background:linear-gradient(135deg,#ffe6f2,#ffd6ea);
+  border:2px solid #ffb6d5;
+}
+
+/* Follow section */
+.follow-me{
+  margin-top:30px;
+}
+
+/* Liste icônes */
+.list-inline{
+  list-style:none;
+  padding:0;
+}
+
+.list-inline li{
+  display:inline;
+  margin:0 15px;
+}
+
+/* Icônes réseaux */
+.list-inline i{
+  font-size:38px;
+  color:#ff4da6;
+  transition:0.3s;
+}
+
+.list-inline i:hover{
+  transform:scale(1.2);
+  color:#ff1f84;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+  .intro-card{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .intro-text{
+    text-align:center;
+    margin-bottom:20px;
+  }
+
+  .card-white{
+    width:100%;
+  }
+
+}
